@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitality | SDG 3 Health Campaign</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    
+    <header>
+        <nav>
+            <div class="logo">SDG 3: Vitality</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#tips">Wellness Tips</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="home">
+        <h1>Good Health and Well-being</h1>
+        <p class="hero-text">
+            Join our campaign to promote healthy lives and well-being for all at all ages. 
+            Small steps today lead to a healthier tomorrow.
+        </p>
+        <a href="#tips" class="cta-button">Start Your Journey</a>
+    </section>
+    <section id="tips">
+        <h2>Interactive Wellness Tips</h2>
+        <p class="section-subtitle">Click on a tip below to reveal more info (Powered by jQuery)</p>
+        
+        <div class="tips-container">
+            <div class="tip-card">
+                <div class="tip-header">1. Mental Health Matters <span>▼</span></div>
+                <div class="tip-content">
+                    Take 10 minutes a day to meditate or practice mindfulness. It reduces stress and improves focus.
+                </div>
+            </div>
+            <div class="tip-card">
+                <div class="tip-header">2. Hydration is Key <span>▼</span></div>
+                <div class="tip-content">
+                    Drink at least 8 glasses of water daily. Staying hydrated boosts energy and skin health.
+                </div>
+            </div>
+            <div class="tip-card">
+                <div class="tip-header">3. Stay Active <span>▼</span></div>
+                <div class="tip-content">
+                    Aim for 30 minutes of moderate exercise daily. Walking, cycling, or yoga are great starts.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>Community Activity Gallery</h2>
+        <div class="carousel-container" id="carousel-container">
+            <div class="carousel-slide">
+                <img src="image/run.jpg" alt="Running">
+                <img src="image/yoga.jpg" alt="Yoga">
+                <img src="image/food.jpg" alt="Healthy Food">
+                <img src="image/gym.jpg" alt="Gym">
+                <img src="image/cycling.jpg" alt="Cycling">
+            </div>
+            <button class="prev" id="prevBtn">&#10094;</button>
+            <button class="next" id="nextBtn">&#10095;</button>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>About & Contact</h2>
+        <div class="contact-grid">
+            <div class="about-text">
+                <h3>About SDG 3</h3>
+                <p>Sustainable Develoment Goal 3 aspires to ensure health and well-being for all, including a bold commitment to end the epidemics of AIDS, tuberculosis, malaria and other communicable diseases by 2030.</p>
+                <br>
+                <h3>Contact Us</h3>
+                <p>Email: health@sdg3campaign.org</p>
+                <p>Phone: +60 11-849 7449</p>
+            </div>
+            <div class="contact-form">
+                <form>
+                    <label>Join our Newsletter</label>
+                    <input type="text" placeholder="Your Name">
+                    <input type="email" placeholder="Your Email">
+                    <button type="submit" class="cta-button" style="border:none;">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 SDG3 Health Campaign. All Rights Reserved.</p>
+        <div class="social-links">
+            <a href="#">Facebook</a> | <a href="#">Twitter</a> | <a href="#">Instagram</a>
+        </div>
+    </footer>
+</body>
+</html>

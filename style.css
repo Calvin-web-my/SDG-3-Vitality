@@ -1,0 +1,388 @@
+/* =========================================
+   MODERN VITALITY THEME (2025 DESIGN)
+   ========================================= */
+
+/* --- 1. VARIABLES & RESET --- */
+:root {
+    /* Modern Palette: Calming Teals & Sages for Health */
+    --primary: #0f766e;       /* Deep Teal */
+    --primary-light: #14b8a6; /* Vibrant Teal */
+    --accent: #f0fdfa;        /* Very Light Mint Background */
+    --text-main: #1e293b;     /* Slate Gray (Softer than black) */
+    --text-light: #64748b;    /* Muted Gray */
+    --white: #ffffff;
+    
+    /* UI Elements */
+    --radius: 12px;           /* Softer rounded corners */
+    --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif; /* Modern System Fonts */
+    line-height: 1.7;
+    color: var(--text-main);
+    background-color: var(--accent);
+    -webkit-font-smoothing: antialiased; /* Smoother text on Mac */
+}
+
+/* --- 2. NAVIGATION (Glassmorphism) --- */
+header {
+    background-color: rgba(255, 255, 255, 0.85); /* Translucent */
+    backdrop-filter: blur(12px);                 /* Blur effect behind */
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--primary);
+    letter-spacing: -0.5px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 600;
+    font-size: 0.95rem;
+    position: relative;
+    transition: color 0.3s;
+}
+
+/* Underline animation on hover */
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: var(--primary-light);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* --- 3. HERO SECTION --- */
+#home {
+    /* Gradient Overlay for better text readability */
+    background: linear-gradient(135deg, rgba(15, 118, 110, 0.9), rgba(20, 184, 166, 0.7)), 
+                url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 85vh; /* Slightly shorter than full screen */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+    padding: 0 20px;
+}
+
+#home h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.hero-text {
+    font-size: 1.25rem;
+    margin-bottom: 30px;
+    max-width: 650px;
+    opacity: 0.95;
+}
+
+.cta-button {
+    background-color: var(--white);
+    color: var(--primary);
+    padding: 15px 35px;
+    border-radius: 50px; /* Pill shape */
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    transform: translateY(-3px); /* Lift effect */
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    background-color: #f8fafc;
+}
+
+/* --- 4. SECTIONS & LAYOUT --- */
+section {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: var(--primary);
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.section-subtitle {
+    text-align: center;
+    margin-bottom: 50px;
+    color: var(--text-light);
+    font-size: 1.1rem;
+}
+
+/* --- 5. WELLNESS TIPS (Modern Cards) --- */
+.tips-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.tip-card {
+    background: var(--white);
+    border-left: none; /* Removed old style */
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tip-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-hover);
+}
+
+.tip-header {
+    padding: 20px 25px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1.1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--primary);
+    background-color: var(--white);
+}
+
+.tip-header span {
+    color: var(--primary-light);
+    font-size: 0.9rem;
+}
+
+.tip-header:hover {
+    background-color: #f8fafc;
+}
+
+.tip-content {
+    padding: 0 25px 25px 25px;
+    color: var(--text-light);
+    line-height: 1.6;
+    display: none;
+}
+
+/* --- 6. GALLERY (Refined Frame) --- */
+.carousel-container {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 20px; /* More rounded */
+    box-shadow: var(--shadow-hover);
+}
+
+.carousel-slide {
+    display: flex;
+    width: 100%;
+    height: 500px; /* Taller for modern feel */
+    background-color: #ddd;
+}
+
+.carousel-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
+
+.carousel-slide img.active {
+    display: block;
+    animation: fadeIn 15s ease-in-out;
+}
+
+/* Fade animation for smoother slide */
+@keyframes fadeIn {
+    from { opacity: 0.8; }
+    to { opacity: 1; }
+}
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(255, 255, 255, 0.2); /* Glass effect buttons */
+    backdrop-filter: blur(5px);
+    color: var(--white);
+    border: 1px solid rgba(255,255,255,0.4);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+    margin: 0 20px;
+}
+
+.next { right: 0; }
+.prev { left: 0; }
+
+.prev:hover, .next:hover {
+    background-color: var(--white);
+    color: var(--primary);
+    transform: translateY(-50%) scale(1.1);
+}
+
+/* --- 7. CONTACT FORM (Clean Grid) --- */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    background: var(--white);
+    padding: 60px;
+    border-radius: 24px; /* Large radius for container */
+    box-shadow: var(--shadow);
+    align-items: center;
+}
+
+.about-text h3 {
+    color: var(--primary);
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.about-text p {
+    color: var(--text-light);
+    margin-bottom: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+form label {
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+input, textarea {
+    padding: 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+    background-color: #f8fafc;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primary-light);
+    background-color: var(--white);
+}
+
+/* Form button */
+form button.cta-button {
+    background-color: var(--primary);
+    color: var(--white);
+    border: none;
+    margin-top: 10px;
+    width: 100%;
+}
+
+form button.cta-button:hover {
+    background-color: var(--primary-light);
+    color: var(--white);
+}
+
+/* --- 8. FOOTER --- */
+footer {
+    background-color: var(--text-main); /* Dark Slate */
+    color: #cbd5e1; /* Light gray text */
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+
+.social-links {
+    margin-top: 20px;
+}
+
+.social-links a {
+    color: var(--white);
+    margin: 0 15px;
+    text-decoration: none;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+}
+
+.social-links a:hover {
+    opacity: 1;
+}
+
+/* --- 9. RESPONSIVE --- */
+@media (max-width: 768px) {
+    #home h1 { font-size: 2.5rem; }
+    
+    .nav-links { 
+        display: none; /* Note: In a real project, you'd add a hamburger menu JS here */
+    } 
+    
+    .contact-grid { 
+        grid-template-columns: 1fr; 
+        padding: 30px;
+    }
+    
+    .carousel-slide { height: 300px; }
+    
+    .section-subtitle { margin-bottom: 30px; }
+}
